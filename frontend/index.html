@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MCA Agent</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section id="landing" class="landing">
+    <div class="landing-inner">
+      <div class="badge">About</div>
+      <h1 class="landing-title">MCA Agent</h1>
+      <p class="landing-sub">Agentic interface for MCA Annual Reports (2007–2025). Semantic Q&amp;A · Summaries · Statistics</p>
+      <p class="landing-note">Tap, click, or swipe up to start</p>
+      <div class="swipe">▴</div>
+    </div>
+  </section>
+
+  <header class="topbar">
+    <div class="brand"><span class="dot"></span><h1>MCA Agent</h1></div>
+    <button id="themeToggle" class="theme-toggle" title="Toggle theme"><span id="themeIcon">🌙</span></button>
+  </header>
+
+  <div id="bg" class="bg"></div>
+  <div class="scrim"></div>
+
+  <main class="container">
+    <div id="chat" class="chat"></div>
+    <div class="composer">
+      <input id="input" class="input" placeholder="Ask your question…" />
+      <button id="send" class="btn">Send</button>
+    </div>
+    <p class="hint">MCA Agent can make mistakes.</p>
+  </main>
+
+  <!-- TEMP: image test (remove later) -->
+  <!-- <img src="bg.jpg?v=2" style="position:fixed;top:8px;left:8px;width:120px;border:1px solid red;z-index:9999;"> -->
+
+  <script src="app.js"></script>
+</body>
+</html>
