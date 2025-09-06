@@ -26,7 +26,7 @@ Linux:
 bash
 Copy code
 sudo apt-get install ocrmypdf tesseract-ocr ghostscript
-📂 Repo structure
+## Repo structure
 graphql
 Copy code
 mca-agent/
@@ -78,7 +78,7 @@ Build retrieval index
 bash
 Copy code
 python3 backend/indexers/build_index.py
-🚀 Run backend
+## Run backend
 bash
 Copy code
 python3 -m uvicorn backend.app:app --reload --port 8000
@@ -115,7 +115,8 @@ OLLAMA_BASE_URL=http://localhost:11434
 OLLAMA_MODEL=gemma:2b
 OLLAMA_MAX_TOKENS=700
 TEMPERATURE=0.2
-⚠️ Notes
+
+## Notes
 Do not commit PDFs, OCR outputs, or index files — they are too large for GitHub.
 
 Every new user must:
